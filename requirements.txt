@@ -1,0 +1,20 @@
+﻿# Core Deep Learning & Computer Vision
+tensorflow>=2.16.1,<2.20
+opencv-python>=4.9.0
+numpy>=1.26.4,<2.1
+ultralytics>=8.3.0
+lap>=0.5.12
+torch
+torchvision
+
+# Web Framework & Security
+Flask>=3.0.0
+Flask-WTF>=1.2.2,<2.0
+Werkzeug>=3.0.0
+requests>=2.31.0
+
+# Evaluation & Metrics
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+gunicorn>=22.0.0
+reportlab>=4.2.0

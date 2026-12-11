@@ -1,0 +1,14 @@
+.env
+instance/
+*.db
+logs/
+venv/
+__pycache__/
+*.pyc
+static/uploads/*
+!static/uploads/.gitkeep
+*.db*
+*.backup*
+*.zip
+static/evidence/
+static/keyframes/
